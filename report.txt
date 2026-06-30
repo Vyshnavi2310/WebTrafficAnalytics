@@ -1,0 +1,2 @@
+Summary
+Most visited pages and exit distribution generated.

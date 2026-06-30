@@ -1,0 +1,6 @@
+SessionID,UserID,Page,PageViews,SessionDuration,ExitPage
+1,101,Home,5,320,No
+2,102,Products,3,180,Yes
+3,103,Home,7,420,No
+4,104,Checkout,2,90,Yes
+5,105,About,4,210,No
